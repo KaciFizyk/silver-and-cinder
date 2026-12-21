@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "silverandcinder:pythracite_block"
+    }
+  ],
+  "result": {
+    "item": "silverandcinder:pythracite",
+    "count": 9
+  }
+}

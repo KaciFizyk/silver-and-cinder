@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "silverandcinder:rose_gold_ingot",
+    "silverandcinder:rose_gold_nugget",
+    "silverandcinder:rose_gold_block",
+    "silverandcinder:rose_gold_sword",
+    "silverandcinder:rose_gold_pickaxe",
+    "silverandcinder:rose_gold_axe",
+    "silverandcinder:rose_gold_shovel",
+    "silverandcinder:rose_gold_hoe",
+    "silverandcinder:rose_gold_helmet",
+    "silverandcinder:rose_gold_chestplate",
+    "silverandcinder:rose_gold_leggings",
+    "silverandcinder:rose_gold_boots",
+    "silverandcinder:rose_gold_horse_armor",
+    "silverandcinder:rose_gold_lantern",
+    "silverandcinder:rose_gold_apple",
+    "silverandcinder:rose_gold_chain",
+    "silverandcinder:rose_gold_berries",
+    "silverandcinder:rose_gold_flower_pot",
+    {
+      "id": "silverandcinder:rose_gold_knife",
+      "required": false
+    },
+    "silverandcinder:rose_gold_candelabra"
+  ]
+}

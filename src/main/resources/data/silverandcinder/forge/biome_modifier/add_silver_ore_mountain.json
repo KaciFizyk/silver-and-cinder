@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#silverandcinder:has_mountain_silver",
+  "features": "silverandcinder:silver_ore_mountain_placed",
+  "step": "underground_ores"
+}

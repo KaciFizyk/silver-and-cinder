@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/rose_gold"
+    }
+  ],
+  "result": {
+    "item": "silverandcinder:rose_gold_nugget",
+    "count": 9
+  }
+}

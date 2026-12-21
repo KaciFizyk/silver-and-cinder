@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/chain",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "silverandcinder:block/rose_gold_chain",
+    "all": "silverandcinder:block/rose_gold_chain"
+  }
+}

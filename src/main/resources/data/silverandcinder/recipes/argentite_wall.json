@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "silverandcinder:argentite"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:argentite_wall",
+    "count": 6
+  }
+}

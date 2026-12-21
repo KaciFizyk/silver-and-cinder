@@ -1,0 +1,63 @@
+{
+  "display": {
+    "icon": {
+      "item": "silverandcinder:silver_sword"
+    },
+    "title": {
+      "translate": "advancements.silverandcinder.smite_silver.title"
+    },
+    "description": {
+      "translate": "advancements.silverandcinder.smite_silver.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "smite_in_inventory": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "silverandcinder:smite_silver_tools",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:smite",
+                "levels": {
+                  "min": 5
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "smite_enchanted": {
+      "trigger": "minecraft:enchanted_item",
+      "conditions": {
+        "item": {
+          "tag": "silverandcinder:smite_silver_tools",
+          "enchantments": [
+            {
+              "enchantment": "minecraft:smite",
+              "levels": {
+                "min": 5
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "parent": "silverandcinder:main/silver_sword",
+  "rewards": {
+    "experience": 100
+  },
+  "requirements": [
+    [
+      "smite_in_inventory",
+      "smite_enchanted"
+    ]
+  ]
+}

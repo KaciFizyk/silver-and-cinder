@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "silverandcinder:cut_silver"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:cut_silver_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "type": "silverandcinder:deep_jigsaw",
+  "biomes": "#silverandcinder:has_silver_mine",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "start_pool": "silverandcinder:silver_mine/start",
+  "size": 12,
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": -18
+    },
+    "max_inclusive": {
+      "absolute": -10
+    }
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "max_distance_from_center": 112,
+  "prune_floating": true,
+  "conditional_piece": {
+    "piece": "silverandcinder:silver_mine/corridor_spawner",
+    "replacement": "silverandcinder:silver_mine/corridor_spawner_empty",
+    "replacement_processors": "silverandcinder:silver_mine_corridor",
+    "requires_any": [
+      "silverandcinder:silver_mine/room_storage",
+      "silverandcinder:silver_mine/corridor_chest"
+    ],
+    "base_count": 1,
+    "bonus_piece": "silverandcinder:silver_mine/hub",
+    "bonus_threshold": 3,
+    "bonus_count": 1
+  },
+  "special_pieces": [
+    {
+      "chance": 0.53,
+      "pieces": [
+        "silverandcinder:silver_mine/room_storage"
+      ],
+      "processors": "silverandcinder:silver_mine_room_amulet",
+      "min_cover": 2
+    },
+    {
+      "chance": 1.0,
+      "pieces": [
+        "silverandcinder:silver_mine/hub"
+      ],
+      "processors": "silverandcinder:silver_mine_room",
+      "min_cover": 2,
+      "template": "silverandcinder:silver_mine/hub_spawner"
+    }
+  ],
+  "config_option": "silver_mines"
+}

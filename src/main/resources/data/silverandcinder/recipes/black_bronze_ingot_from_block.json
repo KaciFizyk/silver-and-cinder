@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/black_bronze"
+    }
+  ],
+  "result": {
+    "item": "silverandcinder:black_bronze_ingot",
+    "count": 9
+  }
+}

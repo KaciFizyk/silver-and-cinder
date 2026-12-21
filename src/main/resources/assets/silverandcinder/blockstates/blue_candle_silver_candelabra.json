@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "axis=x,candles=1,lit=false": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_1"
+    },
+    "axis=z,candles=1,lit=false": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_1",
+      "y": 90
+    },
+    "axis=x,candles=1,lit=true": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_1_lit"
+    },
+    "axis=z,candles=1,lit=true": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_1_lit",
+      "y": 90
+    },
+    "axis=x,candles=2,lit=false": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_2"
+    },
+    "axis=z,candles=2,lit=false": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_2",
+      "y": 90
+    },
+    "axis=x,candles=2,lit=true": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_2_lit"
+    },
+    "axis=z,candles=2,lit=true": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_2_lit",
+      "y": 90
+    },
+    "axis=x,candles=3,lit=false": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_3"
+    },
+    "axis=z,candles=3,lit=false": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_3",
+      "y": 90
+    },
+    "axis=x,candles=3,lit=true": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_3_lit"
+    },
+    "axis=z,candles=3,lit=true": {
+      "model": "silverandcinder:block/blue_candle_silver_candelabra_3_lit",
+      "y": 90
+    }
+  }
+}

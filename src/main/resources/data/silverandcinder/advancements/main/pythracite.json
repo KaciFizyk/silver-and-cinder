@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "silverandcinder:pythracite"
+    },
+    "title": {
+      "translate": "advancements.silverandcinder.pythracite.title"
+    },
+    "description": {
+      "translate": "advancements.silverandcinder.pythracite.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "pythracite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverandcinder:pythracite"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverandcinder:main/root"
+}

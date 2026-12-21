@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:ingots/silver",
+    "#forge:ingots/rose_gold",
+    "#forge:ingots/black_bronze",
+    "#forge:ingots/blazesteel"
+  ]
+}

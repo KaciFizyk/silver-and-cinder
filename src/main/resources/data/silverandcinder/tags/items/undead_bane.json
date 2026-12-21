@@ -1,0 +1,13 @@
+{
+  "values": [
+    "silverandcinder:silver_sword",
+    "silverandcinder:silver_pickaxe",
+    "silverandcinder:silver_axe",
+    "silverandcinder:silver_shovel",
+    "silverandcinder:silver_hoe",
+    {
+      "id": "silverandcinder:silver_knife",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "silverandcinder:pythracite"
+    }
+  ],
+  "result": {
+    "item": "minecraft:firework_rocket",
+    "count": 3,
+    "nbt": "{Fireworks:{Flight:4b},silverandcinder_pythracite:1b}"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silverandcinder:silver_knife",
+      "required": false
+    },
+    {
+      "id": "silverandcinder:rose_gold_knife",
+      "required": false
+    },
+    {
+      "id": "silverandcinder:black_bronze_knife",
+      "required": false
+    },
+    {
+      "id": "silverandcinder:blazesteel_knife",
+      "required": false
+    },
+    {
+      "id": "silverandcinder:cindersteel_knife",
+      "required": false
+    }
+  ]
+}

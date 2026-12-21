@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "silverandcinder:pythracite_ore_lava",
+    "silverandcinder:pythracite_ore_scattered"
+  ],
+  "step": "underground_decoration"
+}

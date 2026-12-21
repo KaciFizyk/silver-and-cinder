@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "silverandcinder:block/argentite_slab"
+    },
+    "type=top": {
+      "model": "silverandcinder:block/argentite_slab_top"
+    },
+    "type=double": {
+      "model": "silverandcinder:block/argentite"
+    }
+  }
+}

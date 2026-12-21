@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "# #",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/rose_gold"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:rose_gold_flower_pot"
+  }
+}

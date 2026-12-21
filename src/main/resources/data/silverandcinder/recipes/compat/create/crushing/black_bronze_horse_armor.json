@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silverandcinder:black_bronze_horse_armor"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "item": "silverandcinder:black_bronze_ingot",
+      "count": 2
+    },
+    {
+      "item": "silverandcinder:black_bronze_ingot",
+      "count": 2,
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 2,
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:string",
+      "count": 2,
+      "chance": 0.25
+    },
+    {
+      "item": "silverandcinder:black_bronze_nugget",
+      "count": 8,
+      "chance": 0.25
+    }
+  ]
+}

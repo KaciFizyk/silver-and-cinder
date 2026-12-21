@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "silverandcinder:polished_argentite"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:polished_argentite_stairs",
+    "count": 4
+  }
+}

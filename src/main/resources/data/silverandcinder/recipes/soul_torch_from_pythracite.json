@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P",
+    "S",
+    "B"
+  ],
+  "key": {
+    "P": { "item": "silverandcinder:pythracite" },
+    "S": { "item": "minecraft:stick" },
+    "B": { "tag": "minecraft:soul_fire_base_blocks" }
+  },
+  "result": {
+    "item": "minecraft:soul_torch",
+    "count": 6
+  }
+}

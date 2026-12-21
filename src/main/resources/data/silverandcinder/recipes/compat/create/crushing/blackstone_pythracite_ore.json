@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silverandcinder:blackstone_pythracite_ore"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "item": "silverandcinder:pythracite",
+      "count": 2
+    },
+    {
+      "item": "silverandcinder:pythracite",
+      "chance": 0.5
+    },
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.75
+    },
+    {
+      "item": "minecraft:blackstone",
+      "chance": 0.125
+    }
+  ]
+}

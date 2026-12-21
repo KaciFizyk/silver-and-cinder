@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "silverandcinder:silver_amulet"
+    },
+    "title": {
+      "translate": "advancements.silverandcinder.silver_amulet.title"
+    },
+    "description": {
+      "translate": "advancements.silverandcinder.silver_amulet.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "amulet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverandcinder:silver_amulet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverandcinder:main/root"
+}

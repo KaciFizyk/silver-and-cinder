@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "silverandcinder:argentite"
+  },
+  "result": "silverandcinder:argentite_stairs",
+  "count": 1
+}

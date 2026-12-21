@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_silver"
+    }
+  ],
+  "results": [
+    {
+      "item": "silverandcinder:silver_nugget",
+      "count": 9
+    },
+    {
+      "item": "minecraft:prismarine_shard",
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "chance": 0.125
+    }
+  ]
+}

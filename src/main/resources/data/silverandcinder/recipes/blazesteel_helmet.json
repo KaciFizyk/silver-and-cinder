@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/blazesteel"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:blazesteel_helmet"
+  }
+}

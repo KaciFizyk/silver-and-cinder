@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "hanging=false": { "model": "silverandcinder:block/rose_gold_lantern" },
+    "hanging=true": { "model": "silverandcinder:block/rose_gold_lantern_hanging" }
+  }
+}

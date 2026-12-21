@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": [
+    {
+      "item": "silverandcinder:rose_gold_sword"
+    },
+    {
+      "item": "silverandcinder:rose_gold_pickaxe"
+    },
+    {
+      "item": "silverandcinder:rose_gold_axe"
+    },
+    {
+      "item": "silverandcinder:rose_gold_shovel"
+    },
+    {
+      "item": "silverandcinder:rose_gold_hoe"
+    },
+    {
+      "item": "silverandcinder:rose_gold_helmet"
+    },
+    {
+      "item": "silverandcinder:rose_gold_chestplate"
+    },
+    {
+      "item": "silverandcinder:rose_gold_leggings"
+    },
+    {
+      "item": "silverandcinder:rose_gold_boots"
+    },
+    {
+      "item": "silverandcinder:rose_gold_horse_armor"
+    }
+  ],
+  "result": "silverandcinder:rose_gold_nugget"
+}

@@ -1,0 +1,31 @@
+{
+  "feature": "silverandcinder:pythracite_ore_lava",
+  "placement": [
+    {
+      "type": "silverandcinder:config_enabled",
+      "option": "pythracite"
+    },
+    {
+      "type": "minecraft:count",
+      "count": 8
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 5
+        },
+        "max_inclusive": {
+          "absolute": 60
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

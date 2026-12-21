@@ -1,0 +1,59 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "silverandcinder:silver_mine/dead_end_1",
+        "projection": "rigid",
+        "processors": "silverandcinder:silver_mine_room"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "silverandcinder:silver_mine/dead_end_2",
+        "projection": "rigid",
+        "processors": "silverandcinder:silver_mine_room"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "silverandcinder:silver_mine/dead_end_3",
+        "projection": "rigid",
+        "processors": "silverandcinder:silver_mine_room"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "silverandcinder:silver_mine/tunnel_end_1",
+        "projection": "rigid",
+        "processors": "silverandcinder:silver_mine_corridor"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "silverandcinder:silver_mine/tunnel_end_2",
+        "projection": "rigid",
+        "processors": "silverandcinder:silver_mine_corridor"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "silverandcinder:silver_mine/tunnel_end_3",
+        "projection": "rigid",
+        "processors": "silverandcinder:silver_mine_corridor"
+      }
+    }
+  ]
+}

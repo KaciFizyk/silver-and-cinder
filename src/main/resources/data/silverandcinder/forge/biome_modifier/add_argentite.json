@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "silverandcinder:argentite_lower",
+    "silverandcinder:argentite_upper"
+  ],
+  "step": "underground_ores"
+}

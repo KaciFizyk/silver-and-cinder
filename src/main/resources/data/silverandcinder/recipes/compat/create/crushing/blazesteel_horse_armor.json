@@ -1,0 +1,34 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silverandcinder:blazesteel_horse_armor"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "item": "silverandcinder:blazesteel_ingot",
+      "count": 2
+    },
+    {
+      "item": "silverandcinder:blazesteel_ingot",
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:leather",
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:string",
+      "count": 2,
+      "chance": 0.25
+    }
+  ]
+}

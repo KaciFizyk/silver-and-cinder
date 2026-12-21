@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    " N ",
+    "III"
+  ],
+  "key": {
+    "N": {
+      "tag": "forge:nuggets/rose_gold"
+    },
+    "I": {
+      "tag": "forge:ingots/rose_gold"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:rose_gold_candelabra"
+  }
+}

@@ -1,0 +1,26 @@
+Silver & Cinder - asset license
+
+Copyright (c) 2026 Kaci
+
+The following files are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0):
+
+  - all textures:      src/main/resources/assets/silverandcinder/textures/
+  - all models:        src/main/resources/assets/silverandcinder/models/
+                       src/main/resources/assets/minecraft/models/
+  - structure files:   src/main/resources/data/silverandcinder/structures/
+  - the mod logo:      src/main/resources/silverandcinder_logo.png
+
+and their copies inside the mod's JAR file.
+
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+In short: you may share and adapt these assets if you credit the author (Kaci,
+Silver & Cinder), do not use them for commercial purposes, and release your
+adaptations under the same license.
+
+Additional permission (this does not restrict the license above, it only adds to it):
+Regardless of the NonCommercial clause, you may include the unmodified mod in
+any modpack (including modpacks on CurseForge, Modrinth or other platforms that
+pay their creators).

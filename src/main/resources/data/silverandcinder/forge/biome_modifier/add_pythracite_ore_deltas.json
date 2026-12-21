@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:basalt_deltas",
+  "features": "silverandcinder:pythracite_ore_deltas",
+  "step": "underground_decoration"
+}

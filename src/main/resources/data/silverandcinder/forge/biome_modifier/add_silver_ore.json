@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "silverandcinder:silver_ore_low_placed",
+    "silverandcinder:silver_ore_high_placed"
+  ],
+  "step": "underground_ores"
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "item": "silverandcinder:silver_ingot"
+    },
+    "title": {
+      "translate": "advancements.silverandcinder.root.title"
+    },
+    "description": {
+      "translate": "advancements.silverandcinder.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "silverandcinder:textures/block/polished_argentite.png"
+  },
+  "criteria": {
+    "raw_silver": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverandcinder:raw_silver"
+            ]
+          }
+        ]
+      }
+    },
+    "silver_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverandcinder:silver_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "raw_silver",
+      "silver_ingot"
+    ]
+  ]
+}

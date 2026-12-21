@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/black_bronze"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:black_bronze_leggings"
+  }
+}

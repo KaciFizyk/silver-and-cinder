@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "silverandcinder:block/argentite",
+    "top": "silverandcinder:block/argentite",
+    "side": "silverandcinder:block/argentite"
+  }
+}

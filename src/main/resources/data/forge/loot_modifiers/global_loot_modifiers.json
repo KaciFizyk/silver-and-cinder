@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "entries": [
+    "silverandcinder:silver_horse_armor_in_simple_dungeon",
+    "silverandcinder:silver_horse_armor_in_abandoned_mineshaft",
+    "silverandcinder:silver_horse_armor_in_desert_pyramid",
+    "silverandcinder:silver_horse_armor_in_jungle_temple",
+    "silverandcinder:silver_horse_armor_in_stronghold_corridor",
+    "silverandcinder:silver_horse_armor_in_village_weaponsmith",
+    "silverandcinder:rose_gold_horse_armor_in_bastion_hoglin_stable",
+    "silverandcinder:rose_gold_horse_armor_in_bastion_other",
+    "silverandcinder:rose_gold_horse_armor_in_ruined_portal",
+    "silverandcinder:rose_gold_horse_armor_in_nether_bridge",
+    "silverandcinder:black_bronze_horse_armor_in_stronghold_corridor",
+    "silverandcinder:black_bronze_horse_armor_in_ancient_city",
+    "silverandcinder:black_bronze_horse_armor_in_jungle_temple",
+    "silverandcinder:black_bronze_horse_armor_in_desert_pyramid",
+    "silverandcinder:blazesteel_horse_armor_in_nether_bridge",
+    "silverandcinder:blazesteel_horse_armor_in_bastion_treasure",
+    "silverandcinder:silver_horse_armor_in_end_city_treasure",
+    "silverandcinder:rose_gold_horse_armor_in_end_city_treasure",
+    "silverandcinder:black_bronze_horse_armor_in_end_city_treasure",
+    "silverandcinder:rose_gold_horse_armor_in_abandoned_mineshaft",
+    "silverandcinder:rose_gold_horse_armor_in_desert_pyramid",
+    "silverandcinder:rose_gold_horse_armor_in_jungle_temple",
+    "silverandcinder:rose_gold_horse_armor_in_simple_dungeon",
+    "silverandcinder:rose_gold_horse_armor_in_stronghold_corridor",
+    "silverandcinder:rose_gold_horse_armor_in_village_weaponsmith"
+  ]
+}

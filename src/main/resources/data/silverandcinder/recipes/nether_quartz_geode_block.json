@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:gems/quartz"
+    }
+  },
+  "result": {
+    "item": "silverandcinder:nether_quartz_geode_block"
+  }
+}
