@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/potted_azure_bluet",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "flowerpot": "silverandcinder:block/rose_gold_flower_pot",
+    "particle": "silverandcinder:block/rose_gold_flower_pot"
+  }
+}

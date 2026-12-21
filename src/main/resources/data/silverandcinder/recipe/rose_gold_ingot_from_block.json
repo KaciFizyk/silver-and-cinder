@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/rose_gold"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silverandcinder:rose_gold_ingot"
+  }
+}

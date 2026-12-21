@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "N",
+    "I",
+    "N"
+  ],
+  "key": {
+    "N": {
+      "tag": "c:nuggets/black_bronze"
+    },
+    "I": {
+      "tag": "c:ingots/black_bronze"
+    }
+  },
+  "result": {
+    "id": "silverandcinder:black_bronze_chain"
+  }
+}

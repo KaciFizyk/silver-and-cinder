@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "silverandcinder:cindersteel_chestplate"
+    },
+    "title": {
+      "translate": "advancements.silverandcinder.cindersteel_set.title"
+    },
+    "description": {
+      "translate": "advancements.silverandcinder.cindersteel_set.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "silverandcinder:cindersteel_helmet"
+          },
+          {
+            "items": "silverandcinder:cindersteel_chestplate"
+          },
+          {
+            "items": "silverandcinder:cindersteel_leggings"
+          },
+          {
+            "items": "silverandcinder:cindersteel_boots"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverandcinder:main/pythracite"
+}

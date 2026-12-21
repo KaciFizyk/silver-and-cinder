@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "silverandcinder:cut_silver"
+  },
+  "result": {
+    "id": "silverandcinder:cut_silver_slab",
+    "count": 2
+  }
+}

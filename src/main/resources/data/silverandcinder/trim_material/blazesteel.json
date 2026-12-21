@@ -1,0 +1,9 @@
+{
+  "asset_name": "blazesteel",
+  "description": {
+    "color": "#F08A1C",
+    "translate": "trim_material.silverandcinder.blazesteel"
+  },
+  "ingredient": "silverandcinder:blazesteel_ingot",
+  "item_model_index": 0.98
+}

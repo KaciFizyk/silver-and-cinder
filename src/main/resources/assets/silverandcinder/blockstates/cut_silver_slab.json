@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "silverandcinder:block/cut_silver_slab"
+    },
+    "type=top": {
+      "model": "silverandcinder:block/cut_silver_slab_top"
+    },
+    "type=double": {
+      "model": "silverandcinder:block/cut_silver"
+    }
+  }
+}

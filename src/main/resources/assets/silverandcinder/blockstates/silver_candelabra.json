@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "silverandcinder:block/silver_candelabra"
+    },
+    "axis=z": {
+      "model": "silverandcinder:block/silver_candelabra",
+      "y": 90
+    }
+  }
+}

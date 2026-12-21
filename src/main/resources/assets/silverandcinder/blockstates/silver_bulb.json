@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "lit=false,powered=false": {
+      "model": "silverandcinder:block/silver_bulb"
+    },
+    "lit=false,powered=true": {
+      "model": "silverandcinder:block/silver_bulb"
+    },
+    "lit=true,powered=false": {
+      "model": "silverandcinder:block/silver_bulb_lit"
+    },
+    "lit=true,powered=true": {
+      "model": "silverandcinder:block/silver_bulb_lit"
+    }
+  }
+}

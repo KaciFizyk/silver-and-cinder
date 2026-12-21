@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "silverandcinder:silver_shovel",
+    "silverandcinder:rose_gold_shovel",
+    "silverandcinder:black_bronze_shovel",
+    "silverandcinder:blazesteel_shovel",
+    "silverandcinder:cindersteel_shovel"
+  ]
+}

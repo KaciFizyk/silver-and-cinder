@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:ingots/blazesteel"
+    }
+  },
+  "result": {
+    "id": "silverandcinder:blazesteel_chestplate"
+  }
+}

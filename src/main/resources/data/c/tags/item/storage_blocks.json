@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#c:storage_blocks/silver",
+    "#c:storage_blocks/raw_silver",
+    "#c:storage_blocks/rose_gold",
+    "#c:storage_blocks/black_bronze",
+    "#c:storage_blocks/blazesteel",
+    "#c:storage_blocks/pythracite"
+  ]
+}

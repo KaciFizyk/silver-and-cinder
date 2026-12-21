@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:nuggets/black_bronze"
+    }
+  },
+  "result": {
+    "id": "silverandcinder:black_bronze_ingot"
+  }
+}

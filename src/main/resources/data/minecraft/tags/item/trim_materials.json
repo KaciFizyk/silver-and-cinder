@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "silverandcinder:silver_ingot",
+    "silverandcinder:rose_gold_ingot",
+    "silverandcinder:black_bronze_ingot",
+    "silverandcinder:blazesteel_ingot"
+  ]
+}

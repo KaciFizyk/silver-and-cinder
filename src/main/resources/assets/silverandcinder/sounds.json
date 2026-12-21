@@ -1,0 +1,172 @@
+{
+  "block.nether_quartz.break": {
+    "sounds": [
+      "minecraft:block/amethyst/break1",
+      "minecraft:block/amethyst/break2",
+      "minecraft:block/amethyst/break3",
+      "minecraft:block/amethyst/break4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nether_quartz.step": {
+    "sounds": [
+      "minecraft:block/amethyst/step1",
+      "minecraft:block/amethyst/step2",
+      "minecraft:block/amethyst/step3",
+      "minecraft:block/amethyst/step4",
+      "minecraft:block/amethyst/step5",
+      "minecraft:block/amethyst/step6",
+      "minecraft:block/amethyst/step7",
+      "minecraft:block/amethyst/step8",
+      "minecraft:block/amethyst/step9",
+      "minecraft:block/amethyst/step10",
+      "minecraft:block/amethyst/step11",
+      "minecraft:block/amethyst/step12",
+      "minecraft:block/amethyst/step13",
+      "minecraft:block/amethyst/step14"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_quartz.place": {
+    "sounds": [
+      "minecraft:block/amethyst/place1",
+      "minecraft:block/amethyst/place2",
+      "minecraft:block/amethyst/place3",
+      "minecraft:block/amethyst/place4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nether_quartz.hit": {
+    "sounds": [
+      "minecraft:block/amethyst/step1",
+      "minecraft:block/amethyst/step2",
+      "minecraft:block/amethyst/step3",
+      "minecraft:block/amethyst/step4",
+      "minecraft:block/amethyst/step5",
+      "minecraft:block/amethyst/step6",
+      "minecraft:block/amethyst/step7",
+      "minecraft:block/amethyst/step8",
+      "minecraft:block/amethyst/step9",
+      "minecraft:block/amethyst/step10",
+      "minecraft:block/amethyst/step11",
+      "minecraft:block/amethyst/step12"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nether_quartz.fall": {
+    "sounds": [
+      "minecraft:block/amethyst/step1",
+      "minecraft:block/amethyst/step2",
+      "minecraft:block/amethyst/step3",
+      "minecraft:block/amethyst/step4",
+      "minecraft:block/amethyst/step5",
+      "minecraft:block/amethyst/step6",
+      "minecraft:block/amethyst/step7",
+      "minecraft:block/amethyst/step8",
+      "minecraft:block/amethyst/step9",
+      "minecraft:block/amethyst/step10",
+      "minecraft:block/amethyst/step11",
+      "minecraft:block/amethyst/step12",
+      "minecraft:block/amethyst/step14"
+    ]
+  },
+  "block.nether_quartz_bud.break": {
+    "sounds": [
+      {
+        "name": "minecraft:block/amethyst_cluster/break1",
+        "pitch": 0.8,
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/break2",
+        "pitch": 0.8,
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/break3",
+        "pitch": 0.8,
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/break4",
+        "pitch": 0.8,
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nether_quartz_bud.step": {
+    "sounds": [
+      "minecraft:block/amethyst/step1",
+      "minecraft:block/amethyst/step2",
+      "minecraft:block/amethyst/step3",
+      "minecraft:block/amethyst/step4",
+      "minecraft:block/amethyst/step5",
+      "minecraft:block/amethyst/step6",
+      "minecraft:block/amethyst/step7",
+      "minecraft:block/amethyst/step8",
+      "minecraft:block/amethyst/step9",
+      "minecraft:block/amethyst/step10",
+      "minecraft:block/amethyst/step11",
+      "minecraft:block/amethyst/step12",
+      "minecraft:block/amethyst/step13",
+      "minecraft:block/amethyst/step14"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_quartz_bud.place": {
+    "sounds": [
+      {
+        "name": "minecraft:block/amethyst_cluster/place1",
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/place2",
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/place3",
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/place4",
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nether_quartz_bud.hit": {
+    "sounds": [
+      "minecraft:block/amethyst/step1",
+      "minecraft:block/amethyst/step2",
+      "minecraft:block/amethyst/step3",
+      "minecraft:block/amethyst/step4",
+      "minecraft:block/amethyst/step5",
+      "minecraft:block/amethyst/step6",
+      "minecraft:block/amethyst/step7",
+      "minecraft:block/amethyst/step8",
+      "minecraft:block/amethyst/step9",
+      "minecraft:block/amethyst/step10",
+      "minecraft:block/amethyst/step11",
+      "minecraft:block/amethyst/step12"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nether_quartz_bud.fall": {
+    "sounds": [
+      "minecraft:block/amethyst/step1",
+      "minecraft:block/amethyst/step2",
+      "minecraft:block/amethyst/step3",
+      "minecraft:block/amethyst/step4",
+      "minecraft:block/amethyst/step5",
+      "minecraft:block/amethyst/step6",
+      "minecraft:block/amethyst/step7",
+      "minecraft:block/amethyst/step8",
+      "minecraft:block/amethyst/step9",
+      "minecraft:block/amethyst/step10",
+      "minecraft:block/amethyst/step11",
+      "minecraft:block/amethyst/step12",
+      "minecraft:block/amethyst/step14"
+    ]
+  }
+}

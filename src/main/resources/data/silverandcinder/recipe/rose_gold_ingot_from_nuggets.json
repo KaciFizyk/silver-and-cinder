@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:nuggets/rose_gold"
+    }
+  },
+  "result": {
+    "id": "silverandcinder:rose_gold_ingot"
+  }
+}

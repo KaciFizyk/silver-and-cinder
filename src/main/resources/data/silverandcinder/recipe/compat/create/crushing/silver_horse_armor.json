@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silverandcinder:silver_horse_armor"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "silverandcinder:silver_ingot"
+    },
+    {
+      "count": 2,
+      "chance": 0.5,
+      "id": "silverandcinder:silver_ingot"
+    },
+    {
+      "count": 2,
+      "chance": 0.5,
+      "id": "minecraft:leather"
+    },
+    {
+      "count": 2,
+      "chance": 0.25,
+      "id": "minecraft:string"
+    },
+    {
+      "count": 8,
+      "chance": 0.25,
+      "id": "silverandcinder:silver_nugget"
+    }
+  ],
+  "processing_time": 300
+}

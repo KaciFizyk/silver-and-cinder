@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "silverandcinder:polished_argentite"
+  },
+  "result": {
+    "id": "silverandcinder:polished_argentite_slab",
+    "count": 2
+  }
+}

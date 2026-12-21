@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/amethyst_bud",
+  "textures": {
+    "layer0": "silverandcinder:block/medium_nether_quartz_bud"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silverandcinder:blazesteel_horse_armor"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "silverandcinder:blazesteel_ingot"
+    },
+    {
+      "chance": 0.5,
+      "id": "silverandcinder:blazesteel_ingot"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:leather"
+    },
+    {
+      "count": 2,
+      "chance": 0.25,
+      "id": "minecraft:string"
+    }
+  ],
+  "processing_time": 300
+}

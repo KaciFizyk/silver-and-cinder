@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": [
+    {
+      "item": "silverandcinder:black_bronze_sword"
+    },
+    {
+      "item": "silverandcinder:black_bronze_pickaxe"
+    },
+    {
+      "item": "silverandcinder:black_bronze_axe"
+    },
+    {
+      "item": "silverandcinder:black_bronze_shovel"
+    },
+    {
+      "item": "silverandcinder:black_bronze_hoe"
+    },
+    {
+      "item": "silverandcinder:black_bronze_helmet"
+    },
+    {
+      "item": "silverandcinder:black_bronze_chestplate"
+    },
+    {
+      "item": "silverandcinder:black_bronze_leggings"
+    },
+    {
+      "item": "silverandcinder:black_bronze_boots"
+    },
+    {
+      "item": "silverandcinder:black_bronze_horse_armor"
+    }
+  ],
+  "result": {
+    "id": "silverandcinder:black_bronze_nugget"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "silverandcinder:silver_ore",
+    "silverandcinder:deepslate_silver_ore",
+    "silverandcinder:silver_block",
+    "silverandcinder:raw_silver_block",
+    "silverandcinder:cut_silver",
+    "silverandcinder:cut_silver_stairs",
+    "silverandcinder:cut_silver_slab",
+    "silverandcinder:silver_grate",
+    "silverandcinder:chiseled_silver",
+    "silverandcinder:silver_bulb",
+    "silverandcinder:nether_pythracite_ore",
+    "silverandcinder:blackstone_pythracite_ore",
+    "silverandcinder:silver_door",
+    "silverandcinder:silver_trapdoor"
+  ]
+}

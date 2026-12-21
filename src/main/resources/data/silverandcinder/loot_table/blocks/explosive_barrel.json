@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "silverandcinder:explosive_barrel",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "silverandcinder:explosive_barrel",
+              "properties": [
+                "charge"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

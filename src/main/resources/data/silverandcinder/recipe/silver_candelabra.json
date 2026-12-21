@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    " N ",
+    "III"
+  ],
+  "key": {
+    "N": {
+      "tag": "c:nuggets/silver"
+    },
+    "I": {
+      "tag": "c:ingots/silver"
+    }
+  },
+  "result": {
+    "id": "silverandcinder:silver_candelabra"
+  }
+}

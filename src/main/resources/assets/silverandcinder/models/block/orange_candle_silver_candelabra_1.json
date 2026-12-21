@@ -1,0 +1,7 @@
+{
+  "parent": "silverandcinder:block/template_silver_candelabra_1",
+  "textures": {
+    "metal": "silverandcinder:block/silver_candelabra",
+    "candle": "minecraft:block/orange_candle"
+  }
+}

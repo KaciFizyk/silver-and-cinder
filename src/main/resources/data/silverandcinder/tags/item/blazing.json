@@ -1,0 +1,22 @@
+{
+  "values": [
+    "silverandcinder:blazesteel_sword",
+    "silverandcinder:blazesteel_pickaxe",
+    "silverandcinder:blazesteel_axe",
+    "silverandcinder:blazesteel_shovel",
+    "silverandcinder:blazesteel_hoe",
+    "silverandcinder:cindersteel_sword",
+    "silverandcinder:cindersteel_pickaxe",
+    "silverandcinder:cindersteel_axe",
+    "silverandcinder:cindersteel_shovel",
+    "silverandcinder:cindersteel_hoe",
+    {
+      "id": "silverandcinder:blazesteel_knife",
+      "required": false
+    },
+    {
+      "id": "silverandcinder:cindersteel_knife",
+      "required": false
+    }
+  ]
+}

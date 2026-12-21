@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/level/pathfinder/PathType",
+      "name": "SILVERANDCINDER_SILVER",
+      "constructor": "(F)V",
+      "parameters": [0.0]
+    }
+  ]
+}

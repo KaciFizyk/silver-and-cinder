@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/blazesteel"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silverandcinder:blazesteel_ingot"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "silverandcinder:block/polished_argentite",
+    "top": "silverandcinder:block/polished_argentite",
+    "side": "silverandcinder:block/polished_argentite"
+  }
+}

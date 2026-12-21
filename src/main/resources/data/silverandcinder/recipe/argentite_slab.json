@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "silverandcinder:argentite"
+    }
+  },
+  "result": {
+    "count": 6,
+    "id": "silverandcinder:argentite_slab"
+  }
+}

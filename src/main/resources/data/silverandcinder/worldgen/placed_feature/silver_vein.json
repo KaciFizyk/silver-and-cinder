@@ -1,0 +1,12 @@
+{
+  "feature": "silverandcinder:silver_vein",
+  "placement": [
+    {
+      "type": "silverandcinder:config_enabled",
+      "option": "silver_veins"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

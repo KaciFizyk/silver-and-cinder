@@ -1,0 +1,9 @@
+{
+  "asset_name": "black_bronze",
+  "description": {
+    "color": "#9A5AB0",
+    "translate": "trim_material.silverandcinder.black_bronze"
+  },
+  "ingredient": "silverandcinder:black_bronze_ingot",
+  "item_model_index": 0.97
+}

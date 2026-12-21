@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "silverandcinder:rose_gold_chestplate"
+    },
+    "title": {
+      "translate": "advancements.silverandcinder.rose_gold_set.title"
+    },
+    "description": {
+      "translate": "advancements.silverandcinder.rose_gold_set.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "silverandcinder:rose_gold_helmet"
+          },
+          {
+            "items": "silverandcinder:rose_gold_chestplate"
+          },
+          {
+            "items": "silverandcinder:rose_gold_leggings"
+          },
+          {
+            "items": "silverandcinder:rose_gold_boots"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverandcinder:main/root"
+}

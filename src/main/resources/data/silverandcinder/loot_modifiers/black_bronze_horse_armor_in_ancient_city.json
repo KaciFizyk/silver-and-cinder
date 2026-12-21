@@ -1,0 +1,14 @@
+{
+  "type": "silverandcinder:add_item",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/ancient_city"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.08
+    }
+  ],
+  "item": "silverandcinder:black_bronze_horse_armor"
+}

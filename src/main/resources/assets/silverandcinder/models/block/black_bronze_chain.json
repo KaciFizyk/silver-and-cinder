@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/chain",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "silverandcinder:block/black_bronze_chain",
+    "all": "silverandcinder:block/black_bronze_chain"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "silverandcinder:item/cindersteel_horse_armor"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "silverandcinder:silver_helmet",
+    "silverandcinder:silver_chestplate",
+    "silverandcinder:silver_leggings",
+    "silverandcinder:silver_boots",
+    "silverandcinder:rose_gold_helmet",
+    "silverandcinder:rose_gold_chestplate",
+    "silverandcinder:rose_gold_leggings",
+    "silverandcinder:rose_gold_boots",
+    "silverandcinder:black_bronze_helmet",
+    "silverandcinder:black_bronze_chestplate",
+    "silverandcinder:black_bronze_leggings",
+    "silverandcinder:black_bronze_boots",
+    "silverandcinder:blazesteel_helmet",
+    "silverandcinder:blazesteel_chestplate",
+    "silverandcinder:blazesteel_leggings",
+    "silverandcinder:blazesteel_boots",
+    "silverandcinder:cindersteel_helmet",
+    "silverandcinder:cindersteel_chestplate",
+    "silverandcinder:cindersteel_leggings",
+    "silverandcinder:cindersteel_boots"
+  ]
+}

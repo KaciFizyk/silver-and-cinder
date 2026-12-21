@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "silverandcinder:block/blackstone_pythracite_ore_top",
+    "side": "silverandcinder:block/blackstone_pythracite_ore"
+  }
+}
