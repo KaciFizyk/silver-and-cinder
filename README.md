@@ -6,7 +6,7 @@
 
 A Minecraft mod that adds new ores, alloys and gear to enhance the Minecraft world.
 
-**Latest version:** 0.4.0-beta | **Minecraft:** 1.21.1 | **Loader:** NeoForge 21.1.267+
+**Latest version:** 0.5.0-beta | **Minecraft:** 1.21.1 | **Loader:** NeoForge 21.1.267+
 
 ## Materials
 
@@ -31,12 +31,13 @@ Every metal has a full set of tools and armor, plus horse armor. Silver, Rose Go
 - **Silver Tools** deal extra damage to undead.
 
 ### World generation
-- **Abandoned Silver Mines** in the mountains, the only place to find the **Silver Amulet**, which negates Curse of Binding and Curse of Vanishing.
+- **Abandoned Silver Mines** in the mountains, the only place to find the **Silver Amulet**, which negates Curse of Binding and Curse of Vanishing. They have three types of entrances, many different rooms and monster spawners. Cartographers sell a map that leads to one.
 - **Argentite**, a decorative stone found underground.
 - **Nether Quartz Geodes** in the Nether.
 
 ### And more
 - **Explosive Barrel**: can be loaded with gunpowder or pythracite for a bigger explosion.
+- **Piezoelectric Block**: gives off a redstone pulse when something lands on it. The higher the fall, the stronger the signal.
 - **Candelabras** that hold up to three candles of any color.
 - **Rose Gold Apple** and **Rose Gold Berries** with effects.
 - Decorative blocks: cut and chiseled silver, grates, doors, lanterns, chains and flower pots.
