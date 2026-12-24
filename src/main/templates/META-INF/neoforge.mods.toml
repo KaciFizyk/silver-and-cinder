@@ -10,7 +10,7 @@ logoFile="silverandcinder_logo.png"
 authors="Kaci"
 description='''
 Silver & Cinder adds new ores and alloys which will enhance Minecraft world.
-Optional integration: Create, Farmer's Delight, Curios, JEI, Realistic Horse Genetics.
+Optional integration: Create, Farmer's Delight, Curios, JEI.
 '''
 
 [[mixins]]
