@@ -10,6 +10,7 @@
     "PiglinAiMixin",
     "FireworkRocketEntityMixin",
     "WalkNodeEvaluatorMixin",
+    "ServerGamePacketListenerImplAccessor",
     "MobAccessor"
   ],
   "injectors": {

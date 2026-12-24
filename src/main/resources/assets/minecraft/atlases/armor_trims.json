@@ -34,14 +34,22 @@
         "minecraft:trims/models/armor/raiser",
         "minecraft:trims/models/armor/raiser_leggings",
         "minecraft:trims/models/armor/host",
-        "minecraft:trims/models/armor/host_leggings"
+        "minecraft:trims/models/armor/host_leggings",
+        "minecraft:trims/models/armor/flow",
+        "minecraft:trims/models/armor/flow_leggings",
+        "minecraft:trims/models/armor/bolt",
+        "minecraft:trims/models/armor/bolt_leggings"
       ],
       "palette_key": "minecraft:trims/color_palettes/trim_palette",
       "permutations": {
         "silver": "silverandcinder:trims/color_palettes/silver",
         "rose_gold": "silverandcinder:trims/color_palettes/rose_gold",
         "black_bronze": "silverandcinder:trims/color_palettes/black_bronze",
-        "blazesteel": "silverandcinder:trims/color_palettes/blazesteel"
+        "blazesteel": "silverandcinder:trims/color_palettes/blazesteel",
+        "silver_darker": "silverandcinder:trims/color_palettes/silver_darker",
+        "rose_gold_darker": "silverandcinder:trims/color_palettes/rose_gold_darker",
+        "black_bronze_darker": "silverandcinder:trims/color_palettes/black_bronze_darker",
+        "blazesteel_darker": "silverandcinder:trims/color_palettes/blazesteel_darker"
       }
     }
   ]

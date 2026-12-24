@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "silverandcinder:block/piezoelectric_block_top",
+    "side": "silverandcinder:block/piezoelectric_block_side"
+  }
+}

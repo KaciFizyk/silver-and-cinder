@@ -5,5 +5,8 @@
     "translate": "trim_material.silverandcinder.black_bronze"
   },
   "ingredient": "silverandcinder:black_bronze_ingot",
-  "item_model_index": 0.97
+  "item_model_index": 0.97,
+  "override_armor_materials": {
+    "silverandcinder:black_bronze": "black_bronze_darker"
+  }
 }

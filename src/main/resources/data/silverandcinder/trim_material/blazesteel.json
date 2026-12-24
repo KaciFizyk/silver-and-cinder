@@ -5,5 +5,8 @@
     "translate": "trim_material.silverandcinder.blazesteel"
   },
   "ingredient": "silverandcinder:blazesteel_ingot",
-  "item_model_index": 0.98
+  "item_model_index": 0.98,
+  "override_armor_materials": {
+    "silverandcinder:blazesteel": "blazesteel_darker"
+  }
 }

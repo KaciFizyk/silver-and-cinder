@@ -24,6 +24,8 @@ public class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> NETHER_QUARTZ_BUD_HIT = register("block.nether_quartz_bud.hit");
     public static final DeferredHolder<SoundEvent, SoundEvent> NETHER_QUARTZ_BUD_FALL = register("block.nether_quartz_bud.fall");
 
+    public static final DeferredHolder<SoundEvent, SoundEvent> PIEZOELECTRIC_BLOCK_ACTIVATE = register("block.piezoelectric_block.activate");
+
     public static final DeferredSoundType NETHER_QUARTZ = new DeferredSoundType(1.0f, 1.0f,
             NETHER_QUARTZ_BREAK, NETHER_QUARTZ_STEP, NETHER_QUARTZ_PLACE, NETHER_QUARTZ_HIT, NETHER_QUARTZ_FALL);
 

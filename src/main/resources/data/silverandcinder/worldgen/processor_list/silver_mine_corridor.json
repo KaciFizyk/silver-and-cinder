@@ -1,20 +1,1228 @@
 {
   "processors": [
     {
-      "processor_type": "silverandcinder:remove_if_exposed",
-      "blocks": [
-        "minecraft:cobweb"
-      ]
-    },
-    {
       "processor_type": "silverandcinder:bridge_floor",
       "markers": [
         "minecraft:sponge",
-        "minecraft:wet_sponge"
+        "minecraft:target",
+        "minecraft:wet_sponge",
+        "minecraft:clay"
       ],
       "bridge": {
         "Name": "minecraft:spruce_planks"
       }
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:sponge",
+            "probability": 0.34
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:sponge",
+            "probability": 0.4242
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:sponge",
+            "probability": 0.4474
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:gravel"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:sponge",
+            "probability": 0.4762
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:sponge",
+            "probability": 0.4545
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:sponge",
+            "probability": 0.6667
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:tuff"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:sponge",
+            "probability": 0.8
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "silverandcinder:silver_ore"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:sponge"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "silverandcinder:raw_silver_block"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:target",
+            "probability": 0.33
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:coarse_dirt"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:target",
+            "probability": 0.403
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:target",
+            "probability": 0.425
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:gravel"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:target",
+            "probability": 0.5217
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:target",
+            "probability": 0.6364
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:moss_block"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:target"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:rooted_dirt"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:clay",
+            "probability": 0.45
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:gravel"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:clay",
+            "probability": 0.4909
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:coarse_dirt"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:clay",
+            "probability": 0.6429
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:clay"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:hay_block",
+            "probability": 0.48
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:gravel"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:hay_block",
+            "probability": 0.4615
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:coarse_dirt"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:hay_block",
+            "probability": 0.6071
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:hay_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:dried_kelp_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:dried_kelp_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:lava"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.48
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.5385
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:dried_kelp_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:tuff"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:honey_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:honey_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:lava"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.48
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.5385
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:honey_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:tuff"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:green_wool"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:green_wool"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:lava"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.48
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.5385
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:green_wool"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:tuff"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.02
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.0204
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.0208
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "silverandcinder:silver_ore"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.0128
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:coal_ore"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dried_kelp_block",
+            "probability": 0.0086
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:iron_ore"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.3
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.2286
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.2593
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.25
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:tuff"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.1
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "silverandcinder:argentite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.0926
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "silverandcinder:silver_ore"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honey_block",
+            "probability": 0.0122
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "silverandcinder:raw_silver_block"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.36
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.2031
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:moss_block"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.2353
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:packed_mud",
+            "probability": 0.45
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:packed_mud",
+            "probability": 0.4909
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:packed_mud",
+            "probability": 0.6429
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:packed_mud"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:packed_mud",
+            "probability": 0.45
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:packed_mud",
+            "probability": 0.4909
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:packed_mud",
+            "probability": 0.6429
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:packed_mud"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_soil"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:slime_block",
+            "probability": 0.38
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:slime_block",
+            "probability": 0.5161
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:stone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:slime_block",
+            "probability": 0.4667
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:slime_block",
+            "probability": 0.625
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:slime_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "silverandcinder:silver_mine_rock"
+          },
+          "output_state": {
+            "Name": "minecraft:tuff"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:slime_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.4
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.2167
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.1915
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:gravel"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.1579
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.125
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.4643
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone_slab",
+            "Properties": {
+              "type": "bottom",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.4667
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone_slab",
+            "Properties": {
+              "type": "bottom",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:honeycomb_block",
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:stone_slab",
+            "Properties": {
+              "type": "bottom",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:honeycomb_block"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:andesite_slab",
+            "Properties": {
+              "type": "bottom",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:soul_lantern",
+            "probability": 0.8
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:lantern",
+            "Properties": {
+              "hanging": "true",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:soul_lantern",
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:chain",
+            "Properties": {
+              "axis": "y",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:soul_lantern"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:rail",
+            "probability": 0.12
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cobweb",
+            "probability": 0.35
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "silverandcinder:fill_if_air",
+      "marker": "minecraft:wet_sponge",
+      "fill": {
+        "Name": "minecraft:stone"
+      },
+      "deep_fill": {
+        "Name": "minecraft:deepslate",
+        "Properties": {
+          "axis": "y"
+        }
+      },
+      "deep_below": 0,
+      "ragged": [
+        {
+          "marker": "minecraft:mud",
+          "chance": 0.6
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:block_ignore",
+      "blocks": [
+        {
+          "Name": "minecraft:dried_kelp_block"
+        },
+        {
+          "Name": "minecraft:honey_block"
+        },
+        {
+          "Name": "minecraft:packed_mud"
+        },
+        {
+          "Name": "minecraft:green_wool"
+        }
+      ]
+    },
+    {
+      "processor_type": "silverandcinder:pond",
+      "bed": [
+        {
+          "Name": "minecraft:gravel"
+        },
+        {
+          "Name": "minecraft:gravel"
+        },
+        {
+          "Name": "minecraft:mossy_cobblestone"
+        },
+        {
+          "Name": "minecraft:cobblestone"
+        },
+        {
+          "Name": "minecraft:clay"
+        }
+      ],
+      "shore": [
+        {
+          "Name": "minecraft:stone"
+        },
+        {
+          "Name": "minecraft:cobblestone"
+        },
+        {
+          "Name": "minecraft:mossy_cobblestone"
+        },
+        {
+          "Name": "minecraft:gravel"
+        }
+      ],
+      "bridge": {
+        "Name": "minecraft:spruce_planks"
+      }
+    },
+    {
+      "processor_type": "silverandcinder:hanging"
     },
     {
       "processor_type": "silverandcinder:support_pillars",
@@ -40,317 +1248,6 @@
           "waterlogged": "false"
         }
       }
-    },
-    {
-      "processor_type": "minecraft:rule",
-      "rules": [
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:wet_sponge",
-            "probability": 0.008
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:tag_match",
-            "tag": "minecraft:base_stone_overworld"
-          },
-          "output_state": {
-            "Name": "silverandcinder:raw_silver_block"
-          }
-        }
-      ]
-    },
-    {
-      "processor_type": "silverandcinder:fill_if_air",
-      "marker": "minecraft:wet_sponge",
-      "fill": {
-        "Name": "minecraft:stone"
-      },
-      "deep_fill": {
-        "Name": "minecraft:deepslate",
-        "Properties": {
-          "axis": "y"
-        }
-      },
-      "deep_below": 0,
-      "ragged": [
-        {
-          "marker": "minecraft:mud",
-          "chance": 0.6
-        },
-        {
-          "marker": "minecraft:packed_mud",
-          "chance": 0.25
-        }
-      ]
-    },
-    {
-      "processor_type": "minecraft:rule",
-      "rules": [
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:sponge",
-            "probability": 0.015
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "silverandcinder:raw_silver_block"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:cobweb",
-            "probability": 0.5
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:air"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:sponge",
-            "probability": 0.38
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:cobblestone"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:sponge",
-            "probability": 0.35
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:moss_block"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:sponge",
-            "probability": 0.3
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:mossy_cobblestone"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:sponge",
-            "probability": 0.25
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:coarse_dirt"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:sponge",
-            "probability": 0.25
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "silverandcinder:silver_ore"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:block_match",
-            "block": "minecraft:sponge"
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:stone"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:moss_block",
-            "probability": 0.25
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:cobblestone"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:stone",
-            "probability": 0.25
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:cobblestone"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "minecraft:coarse_dirt",
-            "probability": 0.15
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:rooted_dirt"
-          }
-        },
-        {
-          "input_predicate": {
-            "predicate_type": "minecraft:random_block_match",
-            "block": "silverandcinder:silver_ore",
-            "probability": 0.2
-          },
-          "location_predicate": {
-            "predicate_type": "minecraft:always_true"
-          },
-          "output_state": {
-            "Name": "minecraft:stone"
-          }
-        }
-      ]
-    },
-    {
-      "processor_type": "silverandcinder:biome_block_swap",
-      "biomes": "#silverandcinder:silver_mine_cherry_wood",
-      "swaps": [
-        {
-          "from": "minecraft:spruce_log",
-          "to": "minecraft:cherry_log"
-        },
-        {
-          "from": "minecraft:spruce_planks",
-          "to": "minecraft:cherry_planks"
-        },
-        {
-          "from": "minecraft:stripped_spruce_log",
-          "to": "minecraft:stripped_cherry_log"
-        },
-        {
-          "from": "minecraft:spruce_fence",
-          "to": "minecraft:cherry_fence"
-        },
-        {
-          "from": "minecraft:spruce_pressure_plate",
-          "to": "minecraft:cherry_pressure_plate"
-        },
-        {
-          "from": "minecraft:spruce_slab",
-          "to": "minecraft:cherry_slab"
-        },
-        {
-          "from": "minecraft:spruce_stairs",
-          "to": "minecraft:cherry_stairs"
-        },
-        {
-          "from": "minecraft:spruce_trapdoor",
-          "to": "minecraft:cherry_trapdoor"
-        },
-        {
-          "from": "minecraft:spruce_door",
-          "to": "minecraft:cherry_door"
-        },
-        {
-          "from": "minecraft:spruce_fence_gate",
-          "to": "minecraft:cherry_fence_gate"
-        },
-        {
-          "from": "minecraft:spruce_button",
-          "to": "minecraft:cherry_button"
-        },
-        {
-          "from": "minecraft:spruce_sign",
-          "to": "minecraft:cherry_sign"
-        }
-      ]
-    },
-    {
-      "processor_type": "silverandcinder:biome_block_swap",
-      "biomes": "#silverandcinder:silver_mine_oak_wood",
-      "swaps": [
-        {
-          "from": "minecraft:spruce_log",
-          "to": "minecraft:oak_log"
-        },
-        {
-          "from": "minecraft:spruce_planks",
-          "to": "minecraft:oak_planks"
-        },
-        {
-          "from": "minecraft:stripped_spruce_log",
-          "to": "minecraft:stripped_oak_log"
-        },
-        {
-          "from": "minecraft:spruce_fence",
-          "to": "minecraft:oak_fence"
-        },
-        {
-          "from": "minecraft:spruce_pressure_plate",
-          "to": "minecraft:oak_pressure_plate"
-        },
-        {
-          "from": "minecraft:spruce_slab",
-          "to": "minecraft:oak_slab"
-        },
-        {
-          "from": "minecraft:spruce_stairs",
-          "to": "minecraft:oak_stairs"
-        },
-        {
-          "from": "minecraft:spruce_trapdoor",
-          "to": "minecraft:oak_trapdoor"
-        },
-        {
-          "from": "minecraft:spruce_door",
-          "to": "minecraft:oak_door"
-        },
-        {
-          "from": "minecraft:spruce_fence_gate",
-          "to": "minecraft:oak_fence_gate"
-        },
-        {
-          "from": "minecraft:spruce_button",
-          "to": "minecraft:oak_button"
-        },
-        {
-          "from": "minecraft:spruce_sign",
-          "to": "minecraft:oak_sign"
-        }
-      ]
     }
   ]
 }

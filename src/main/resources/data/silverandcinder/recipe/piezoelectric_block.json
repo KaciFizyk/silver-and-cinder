@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "III",
+    "RQR",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/silver"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "Q": {
+      "item": "silverandcinder:nether_quartz_geode_block"
+    }
+  },
+  "result": {
+    "id": "silverandcinder:piezoelectric_block"
+  }
+}

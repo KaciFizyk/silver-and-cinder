@@ -2,6 +2,6 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "silverandcinder:item/black_bronze_leggings",
-    "layer1": "minecraft:trims/items/leggings_trim_black_bronze"
+    "layer1": "minecraft:trims/items/leggings_trim_black_bronze_darker"
   }
 }

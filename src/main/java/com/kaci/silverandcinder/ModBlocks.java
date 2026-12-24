@@ -12,6 +12,7 @@ import net.minecraft.world.level.block.Blocks;
 import com.kaci.silverandcinder.block.SilverBulbBlock;
 import com.kaci.silverandcinder.block.SilverBellBlock;
 import com.kaci.silverandcinder.block.SilverPressurePlateBlock;
+import com.kaci.silverandcinder.block.PiezoelectricBlock;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DoorBlock;
@@ -409,6 +410,14 @@ public class ModBlocks {
                 .lightLevel(state -> light)
                 .pushReaction(PushReaction.DESTROY);
     }
+
+    public static final DeferredHolder<Block, Block> PIEZOELECTRIC_BLOCK = registerBlock("piezoelectric_block",
+            () -> new PiezoelectricBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_LIGHT_GRAY)
+                    .strength(1.5f, 6f)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel(PiezoelectricBlock::lightLevel)
+                    .sound(SoundType.METAL)));
 
     public static final DeferredHolder<Block, Block> NETHER_PYTHRACITE_ORE = registerBlock("nether_pythracite_ore",
             () -> new DropExperienceBlock(UniformInt.of(1, 3), BlockBehaviour.Properties.of()

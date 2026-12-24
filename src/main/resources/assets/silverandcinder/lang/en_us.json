@@ -170,6 +170,7 @@
   "message.silverandcinder.explosive_barrel.charge": "Charge: %s / %s",
   "message.silverandcinder.explosive_barrel.full": "The barrel is too full (%s / %s)",
   "jei.silverandcinder.info.explosive_barrel": "Right-click the Explosive Barrel with Gunpowder (+1) or Pythracite (+2) to load it, up to 40. An empty barrel explodes with power 3 (TNT: 4), a full one with power 23. Right-click with an empty hand to check the charge; a comparator will read it too. Breaking the barrel will keep the charge. When lit, it will stay in place.",
+  "jei.silverandcinder.info.piezoelectric_block": "When a player, mob or falling block lands on the Piezoelectric Block, it gives off a short redstone pulse. The signal strength is equal to the height of the fall in blocks, up to 15. Soft landings (chickens, Slow Falling) only give a signal of 1. Projectiles also trigger it: the faster they fly, the stronger the signal. Dropped items do not trigger it.",
   "block.silverandcinder.argentite": "Argentite",
   "block.silverandcinder.argentite_stairs": "Argentite Stairs",
   "block.silverandcinder.argentite_slab": "Argentite Slab",
@@ -226,5 +227,16 @@
   "block.silverandcinder.small_nether_quartz_bud": "Small Nether Quartz Bud",
   "block.silverandcinder.medium_nether_quartz_bud": "Medium Nether Quartz Bud",
   "block.silverandcinder.large_nether_quartz_bud": "Large Nether Quartz Bud",
-  "block.silverandcinder.nether_quartz_cluster": "Nether Quartz Cluster"
+  "block.silverandcinder.nether_quartz_cluster": "Nether Quartz Cluster",
+  "block.silverandcinder.piezoelectric_block": "Piezoelectric Block",
+  "subtitles.silverandcinder.block.piezoelectric_block.activate": "Piezoelectric Block sparks",
+  "advancements.silverandcinder.silver_mine.title": "Silver Rush",
+  "advancements.silverandcinder.silver_mine.description": "Enter an Abandoned Silver Mine",
+  "advancements.silverandcinder.under_pressure.title": "Under Pressure",
+  "advancements.silverandcinder.under_pressure.description": "Get a signal strength of 15 by falling onto a Piezoelectric Block",
+  "filled_map.silverandcinder.silver_mine": "Silver Mine Explorer Map",
+  "book.silverandcinder.foreman_log": "Foreman's Log",
+  "book.silverandcinder.foreman_log.1": "Day 41\n\nThe vein runs deeper than the surveyors swore. We opened the great chamber today. Silver in every wall. The lads sang all the way out.",
+  "book.silverandcinder.foreman_log.2": "Day 58\n\nSomething walks the lower drifts at night. It will not come near the silver lanterns. I had one hung in every bunk room and one at the entrance.",
+  "book.silverandcinder.foreman_log.3": "Day 63\n\nThe frozen ones broke through from below. We are sealing what we can and leaving the rest. The amulet should be in the store, if nobody took it. If you read this, find it and get out."
 }

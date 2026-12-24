@@ -1,172 +1,518 @@
 {
   "block.nether_quartz.break": {
     "sounds": [
-      "minecraft:block/amethyst/break1",
-      "minecraft:block/amethyst/break2",
-      "minecraft:block/amethyst/break3",
-      "minecraft:block/amethyst/break4"
+      {
+        "name": "silverandcinder:block/nether_quartz/break1",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/break1",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/break2",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/break2",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/break3",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/break3",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/break4",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/break4",
+        "pitch": 1.294
+      }
     ],
     "subtitle": "subtitles.block.generic.break"
   },
   "block.nether_quartz.step": {
     "sounds": [
-      "minecraft:block/amethyst/step1",
-      "minecraft:block/amethyst/step2",
-      "minecraft:block/amethyst/step3",
-      "minecraft:block/amethyst/step4",
-      "minecraft:block/amethyst/step5",
-      "minecraft:block/amethyst/step6",
-      "minecraft:block/amethyst/step7",
-      "minecraft:block/amethyst/step8",
-      "minecraft:block/amethyst/step9",
-      "minecraft:block/amethyst/step10",
-      "minecraft:block/amethyst/step11",
-      "minecraft:block/amethyst/step12",
-      "minecraft:block/amethyst/step13",
-      "minecraft:block/amethyst/step14"
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 0.965,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 1.035,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 0.965,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 1.035,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 0.965,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 1.035,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 0.965,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 1.035,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 0.965,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 1.035,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 0.965,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 1.035,
+        "volume": 1.5
+      }
     ],
     "subtitle": "subtitles.block.generic.footsteps"
   },
   "block.nether_quartz.place": {
     "sounds": [
-      "minecraft:block/amethyst/place1",
-      "minecraft:block/amethyst/place2",
-      "minecraft:block/amethyst/place3",
-      "minecraft:block/amethyst/place4"
+      {
+        "name": "silverandcinder:block/nether_quartz/place1",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/place1",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/place2",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/place2",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/place3",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/place3",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/place4",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/place4",
+        "pitch": 1.294
+      }
     ],
     "subtitle": "subtitles.block.generic.place"
   },
   "block.nether_quartz.hit": {
     "sounds": [
-      "minecraft:block/amethyst/step1",
-      "minecraft:block/amethyst/step2",
-      "minecraft:block/amethyst/step3",
-      "minecraft:block/amethyst/step4",
-      "minecraft:block/amethyst/step5",
-      "minecraft:block/amethyst/step6",
-      "minecraft:block/amethyst/step7",
-      "minecraft:block/amethyst/step8",
-      "minecraft:block/amethyst/step9",
-      "minecraft:block/amethyst/step10",
-      "minecraft:block/amethyst/step11",
-      "minecraft:block/amethyst/step12"
+      {
+        "name": "silverandcinder:block/nether_quartz/hit1",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit1",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit2",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit2",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit3",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit3",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit4",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit4",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit5",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit5",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit6",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/hit6",
+        "pitch": 2.07,
+        "volume": 1.5
+      }
     ],
     "subtitle": "subtitles.block.generic.hit"
   },
   "block.nether_quartz.fall": {
     "sounds": [
-      "minecraft:block/amethyst/step1",
-      "minecraft:block/amethyst/step2",
-      "minecraft:block/amethyst/step3",
-      "minecraft:block/amethyst/step4",
-      "minecraft:block/amethyst/step5",
-      "minecraft:block/amethyst/step6",
-      "minecraft:block/amethyst/step7",
-      "minecraft:block/amethyst/step8",
-      "minecraft:block/amethyst/step9",
-      "minecraft:block/amethyst/step10",
-      "minecraft:block/amethyst/step11",
-      "minecraft:block/amethyst/step12",
-      "minecraft:block/amethyst/step14"
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 1.158
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 1.242
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 1.158
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 1.242
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 1.158
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 1.242
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 1.158
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 1.242
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 1.158
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 1.242
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 1.158
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 1.242
+      }
     ]
   },
   "block.nether_quartz_bud.break": {
     "sounds": [
       {
-        "name": "minecraft:block/amethyst_cluster/break1",
-        "pitch": 0.8,
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/break1",
+        "pitch": 1.206
       },
       {
-        "name": "minecraft:block/amethyst_cluster/break2",
-        "pitch": 0.8,
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/break1",
+        "pitch": 1.294
       },
       {
-        "name": "minecraft:block/amethyst_cluster/break3",
-        "pitch": 0.8,
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/break2",
+        "pitch": 1.206
       },
       {
-        "name": "minecraft:block/amethyst_cluster/break4",
-        "pitch": 0.8,
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/break2",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/break3",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/break3",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/break4",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/break4",
+        "pitch": 1.294
       }
     ],
     "subtitle": "subtitles.block.generic.break"
   },
   "block.nether_quartz_bud.step": {
     "sounds": [
-      "minecraft:block/amethyst/step1",
-      "minecraft:block/amethyst/step2",
-      "minecraft:block/amethyst/step3",
-      "minecraft:block/amethyst/step4",
-      "minecraft:block/amethyst/step5",
-      "minecraft:block/amethyst/step6",
-      "minecraft:block/amethyst/step7",
-      "minecraft:block/amethyst/step8",
-      "minecraft:block/amethyst/step9",
-      "minecraft:block/amethyst/step10",
-      "minecraft:block/amethyst/step11",
-      "minecraft:block/amethyst/step12",
-      "minecraft:block/amethyst/step13",
-      "minecraft:block/amethyst/step14"
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 1.042,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 1.118,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 1.042,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 1.118,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 1.042,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 1.118,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 1.042,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 1.118,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 1.042,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 1.118,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 1.042,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 1.118,
+        "volume": 1.5
+      }
     ],
     "subtitle": "subtitles.block.generic.footsteps"
   },
   "block.nether_quartz_bud.place": {
     "sounds": [
       {
-        "name": "minecraft:block/amethyst_cluster/place1",
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/place1",
+        "pitch": 1.206
       },
       {
-        "name": "minecraft:block/amethyst_cluster/place2",
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/place1",
+        "pitch": 1.294
       },
       {
-        "name": "minecraft:block/amethyst_cluster/place3",
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/place2",
+        "pitch": 1.206
       },
       {
-        "name": "minecraft:block/amethyst_cluster/place4",
-        "volume": 0.8
+        "name": "silverandcinder:block/nether_quartz_bud/place2",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/place3",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/place3",
+        "pitch": 1.294
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/place4",
+        "pitch": 1.206
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/place4",
+        "pitch": 1.294
       }
     ],
     "subtitle": "subtitles.block.generic.place"
   },
   "block.nether_quartz_bud.hit": {
     "sounds": [
-      "minecraft:block/amethyst/step1",
-      "minecraft:block/amethyst/step2",
-      "minecraft:block/amethyst/step3",
-      "minecraft:block/amethyst/step4",
-      "minecraft:block/amethyst/step5",
-      "minecraft:block/amethyst/step6",
-      "minecraft:block/amethyst/step7",
-      "minecraft:block/amethyst/step8",
-      "minecraft:block/amethyst/step9",
-      "minecraft:block/amethyst/step10",
-      "minecraft:block/amethyst/step11",
-      "minecraft:block/amethyst/step12"
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit1",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit1",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit2",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit2",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit3",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit3",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit4",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit4",
+        "pitch": 2.07,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit5",
+        "pitch": 1.93,
+        "volume": 1.5
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz_bud/hit5",
+        "pitch": 2.07,
+        "volume": 1.5
+      }
     ],
     "subtitle": "subtitles.block.generic.hit"
   },
   "block.nether_quartz_bud.fall": {
     "sounds": [
-      "minecraft:block/amethyst/step1",
-      "minecraft:block/amethyst/step2",
-      "minecraft:block/amethyst/step3",
-      "minecraft:block/amethyst/step4",
-      "minecraft:block/amethyst/step5",
-      "minecraft:block/amethyst/step6",
-      "minecraft:block/amethyst/step7",
-      "minecraft:block/amethyst/step8",
-      "minecraft:block/amethyst/step9",
-      "minecraft:block/amethyst/step10",
-      "minecraft:block/amethyst/step11",
-      "minecraft:block/amethyst/step12",
-      "minecraft:block/amethyst/step14"
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 1.254
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step1",
+        "pitch": 1.345
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 1.254
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step2",
+        "pitch": 1.345
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 1.254
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step3",
+        "pitch": 1.345
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 1.254
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step4",
+        "pitch": 1.345
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 1.254
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step5",
+        "pitch": 1.345
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 1.254
+      },
+      {
+        "name": "silverandcinder:block/nether_quartz/step6",
+        "pitch": 1.345
+      }
     ]
+  },
+  "block.piezoelectric_block.activate": {
+    "sounds": [
+      {
+        "name": "silverandcinder:block/piezoelectric_block/activate1"
+      },
+      {
+        "name": "silverandcinder:block/piezoelectric_block/activate2"
+      },
+      {
+        "name": "silverandcinder:block/piezoelectric_block/activate3"
+      }
+    ],
+    "subtitle": "subtitles.silverandcinder.block.piezoelectric_block.activate"
   }
 }

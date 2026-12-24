@@ -1,54 +1,363 @@
 {
-  "type": "silverandcinder:deep_jigsaw",
+  "type": "silverandcinder:silver_mine",
   "biomes": "#silverandcinder:has_silver_mine",
   "step": "underground_structures",
   "spawn_overrides": {},
-  "terrain_adaptation": "none",
-  "start_pool": "silverandcinder:silver_mine/start",
-  "size": 12,
-  "start_height": {
-    "type": "minecraft:uniform",
-    "min_inclusive": {
-      "absolute": -18
-    },
-    "max_inclusive": {
-      "absolute": -10
-    }
-  },
-  "project_start_to_heightmap": "WORLD_SURFACE_WG",
-  "max_distance_from_center": 112,
-  "prune_floating": true,
-  "conditional_piece": {
-    "piece": "silverandcinder:silver_mine/corridor_spawner",
-    "replacement": "silverandcinder:silver_mine/corridor_spawner_empty",
-    "replacement_processors": "silverandcinder:silver_mine_corridor",
-    "requires_any": [
-      "silverandcinder:silver_mine/room_storage",
-      "silverandcinder:silver_mine/corridor_chest"
+  "terrain_adaptation": "beard_thin",
+  "config_option": "silver_mines",
+  "layout": {
+    "wood_entrance": "entrance_wood",
+    "stone_entrance": "entrance_stone",
+    "shaft_entrance": "entrance_shaft",
+    "priority": [
+      "main",
+      "main_next",
+      "stope",
+      "shaft",
+      "shaft_next",
+      "shaft_end"
     ],
-    "base_count": 1,
-    "bonus_piece": "silverandcinder:silver_mine/hub",
-    "bonus_threshold": 3,
-    "bonus_count": 1
-  },
-  "special_pieces": [
-    {
-      "chance": 0.53,
-      "pieces": [
-        "silverandcinder:silver_mine/room_storage"
-      ],
-      "processors": "silverandcinder:silver_mine_room_amulet",
-      "min_cover": 2
+    "ends": "ends",
+    "required": [
+      "stores",
+      "guards"
+    ],
+    "special": [
+      {
+        "chance": 0.67,
+        "pool": "stores",
+        "processors": "silverandcinder:silver_mine_room_amulet"
+      }
+    ],
+    "spawners": {
+      "pool": "guards",
+      "pieces_per_spawner": 18,
+      "spacing": 24
     },
-    {
-      "chance": 1.0,
-      "pieces": [
-        "silverandcinder:silver_mine/hub"
+    "light": {
+      "pieces_per_lamp": 12,
+      "spacing": 16,
+      "darkness_around_spawners": 22
+    },
+    "size": 12,
+    "max_distance_from_center": 114,
+    "min_cover": 5,
+    "min_pieces": 10,
+    "pools": {
+      "entrance_wood": [
+        {
+          "template": "silverandcinder:silver_mine/adit_wood",
+          "variants": 2,
+          "processors": "silverandcinder:silver_mine_entrance",
+          "lamps": "always",
+          "anchor": [
+            9,
+            0,
+            14
+          ],
+          "yard": [
+            4,
+            0,
+            2,
+            14,
+            4,
+            9
+          ]
+        }
       ],
-      "processors": "silverandcinder:silver_mine_room",
-      "min_cover": 2,
-      "template": "silverandcinder:silver_mine/hub_spawner"
+      "entrance_stone": [
+        {
+          "template": "silverandcinder:silver_mine/adit_stone",
+          "variants": 2,
+          "processors": "silverandcinder:silver_mine_entrance",
+          "lamps": "always",
+          "anchor": [
+            9,
+            0,
+            14
+          ],
+          "yard": [
+            4,
+            0,
+            2,
+            14,
+            4,
+            9
+          ]
+        }
+      ],
+      "entrance_shaft": [
+        {
+          "template": "silverandcinder:silver_mine/shaft_head",
+          "variants": 2,
+          "processors": "silverandcinder:silver_mine_shaft_head",
+          "lamps": "always",
+          "anchor": [
+            9,
+            7,
+            9
+          ],
+          "yard": [
+            3,
+            7,
+            3,
+            15,
+            11,
+            15
+          ]
+        }
+      ],
+      "shaft": [
+        {
+          "template": "silverandcinder:silver_mine/shaft_door",
+          "variants": 3,
+          "weight": 30,
+          "processors": "silverandcinder:silver_mine_room",
+          "with": "shaft_rooms"
+        },
+        {
+          "template": "silverandcinder:silver_mine/shaft_mid",
+          "processors": "silverandcinder:silver_mine_room"
+        }
+      ],
+      "shaft_rooms": [
+        {
+          "template": "silverandcinder:silver_mine/shaft_room",
+          "variants": 3,
+          "processors": "silverandcinder:silver_mine_room",
+          "lamps": "always"
+        }
+      ],
+      "shaft_next": [
+        {
+          "template": "silverandcinder:silver_mine/shaft_low",
+          "processors": "silverandcinder:silver_mine_room"
+        }
+      ],
+      "shaft_end": [
+        {
+          "template": "silverandcinder:silver_mine/shaft_station",
+          "variants": 2,
+          "processors": "silverandcinder:silver_mine_room",
+          "lamps": "preferred"
+        }
+      ],
+      "main": [
+        {
+          "template": "silverandcinder:silver_mine/main",
+          "variants": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        }
+      ],
+      "main_next": [
+        {
+          "template": "silverandcinder:silver_mine/main_next",
+          "variants": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        }
+      ],
+      "stope": [
+        {
+          "template": "silverandcinder:silver_mine/stope",
+          "variants": 10,
+          "processors": "silverandcinder:silver_mine_room",
+          "lamps": "preferred"
+        }
+      ],
+      "drifts": [
+        {
+          "template": "silverandcinder:silver_mine/drift",
+          "variants": 5,
+          "weight": 12,
+          "processors": "silverandcinder:silver_mine_corridor",
+          "nest": {
+            "template": "silverandcinder:silver_mine/drift_nest",
+            "variants": 4
+          }
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_long",
+          "variants": 3,
+          "weight": 9,
+          "processors": "silverandcinder:silver_mine_corridor",
+          "nest": {
+            "template": "silverandcinder:silver_mine/drift_long_nest",
+            "variants": 3
+          }
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_turn_left",
+          "variants": 2,
+          "weight": 4,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_turn_right",
+          "variants": 2,
+          "weight": 4,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_side",
+          "variants": 2,
+          "weight": 7,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_t",
+          "variants": 2,
+          "weight": 5,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_cross",
+          "weight": 4,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_stairs_down",
+          "variants": 2,
+          "weight": 3,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_stairs_up",
+          "max": 1,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_flooded",
+          "variants": 2,
+          "weight": 2,
+          "max": 1,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_collapsed",
+          "variants": 3,
+          "weight": 3,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_explosive",
+          "variants": 2,
+          "weight": 2,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_explosive"
+        },
+        {
+          "template": "silverandcinder:silver_mine/drift_guard",
+          "variants": 3,
+          "weight": 2,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/junction",
+          "variants": 2,
+          "weight": 4,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_room"
+        },
+        {
+          "template": "silverandcinder:silver_mine/junction_guard",
+          "weight": 2,
+          "max": 1,
+          "processors": "silverandcinder:silver_mine_room"
+        },
+        {
+          "template": "silverandcinder:silver_mine/room_vein",
+          "variants": 3,
+          "weight": 6,
+          "max": 3,
+          "processors": "silverandcinder:silver_mine_room"
+        },
+        {
+          "template": "silverandcinder:silver_mine/room_store",
+          "variants": 3,
+          "weight": 5,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_room"
+        },
+        {
+          "template": "silverandcinder:silver_mine/room_bunk",
+          "variants": 3,
+          "weight": 4,
+          "max": 2,
+          "processors": "silverandcinder:silver_mine_room",
+          "lamps": "preferred"
+        },
+        {
+          "template": "silverandcinder:silver_mine/room_smelter",
+          "variants": 2,
+          "weight": 4,
+          "max": 1,
+          "processors": "silverandcinder:silver_mine_room"
+        },
+        {
+          "template": "silverandcinder:silver_mine/room_office",
+          "variants": 2,
+          "weight": 4,
+          "max": 1,
+          "processors": "silverandcinder:silver_mine_room"
+        },
+        {
+          "template": "silverandcinder:silver_mine/end_face",
+          "variants": 3,
+          "weight": 3,
+          "processors": "silverandcinder:silver_mine_corridor",
+          "nest": {
+            "template": "silverandcinder:silver_mine/end_face_nest",
+            "variants": 2
+          }
+        }
+      ],
+      "ends": [
+        {
+          "template": "silverandcinder:silver_mine/end_face",
+          "variants": 3,
+          "weight": 3,
+          "processors": "silverandcinder:silver_mine_corridor",
+          "nest": {
+            "template": "silverandcinder:silver_mine/end_face_nest",
+            "variants": 2
+          }
+        },
+        {
+          "template": "silverandcinder:silver_mine/end_cavein",
+          "variants": 3,
+          "weight": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/end_boarded",
+          "variants": 2,
+          "weight": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        }
+      ],
+      "stores": [
+        {
+          "template": "silverandcinder:silver_mine/room_store",
+          "variants": 3,
+          "processors": "silverandcinder:silver_mine_room"
+        }
+      ],
+      "guards": [
+        {
+          "template": "silverandcinder:silver_mine/drift_guard",
+          "variants": 3,
+          "weight": 2,
+          "processors": "silverandcinder:silver_mine_corridor"
+        },
+        {
+          "template": "silverandcinder:silver_mine/junction_guard",
+          "processors": "silverandcinder:silver_mine_room"
+        }
+      ]
     }
-  ],
-  "config_option": "silver_mines"
+  }
 }

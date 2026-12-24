@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "silverandcinder:silver_ore"
+    },
+    "title": {
+      "translate": "advancements.silverandcinder.silver_mine.title"
+    },
+    "description": {
+      "translate": "advancements.silverandcinder.silver_mine.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "found": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "silverandcinder:abandoned_silver_mine"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverandcinder:main/root"
+}

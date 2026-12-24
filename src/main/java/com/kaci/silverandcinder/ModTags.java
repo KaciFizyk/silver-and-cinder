@@ -7,7 +7,9 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.levelgen.structure.Structure;
 
 public class ModTags {
     public static final TagKey<Block> NEEDS_SILVER_TOOL =
@@ -42,4 +44,19 @@ public class ModTags {
 
     public static final TagKey<Item> UNDEAD_BANE =
             ItemTags.create(ResourceLocation.fromNamespaceAndPath(SilverAndCinder.MODID, "undead_bane"));
+
+    public static final TagKey<Block> SILVER_MINE_LAMPS =
+            TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(SilverAndCinder.MODID, "silver_mine_lamps"));
+
+    public static final TagKey<Biome> SILVER_MINE_OAK_WOOD =
+            TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(SilverAndCinder.MODID, "silver_mine_oak_wood"));
+
+    public static final TagKey<Biome> SILVER_MINE_CHERRY_WOOD =
+            TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(SilverAndCinder.MODID, "silver_mine_cherry_wood"));
+
+    public static final TagKey<Biome> SILVER_MINE_STONE_ENTRANCE =
+            TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(SilverAndCinder.MODID, "silver_mine_stone_entrance"));
+
+    public static final TagKey<Structure> ON_SILVER_MINE_MAPS =
+            TagKey.create(Registries.STRUCTURE, ResourceLocation.fromNamespaceAndPath(SilverAndCinder.MODID, "on_silver_mine_maps"));
 }
