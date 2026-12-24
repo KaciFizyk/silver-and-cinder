@@ -156,6 +156,7 @@ public class SilverAndCinder
                 output.accept(ModBlocks.MEDIUM_NETHER_QUARTZ_BUD.get());
                 output.accept(ModBlocks.LARGE_NETHER_QUARTZ_BUD.get());
                 output.accept(ModBlocks.NETHER_QUARTZ_CLUSTER.get());
+                output.accept(ModBlocks.PIEZOELECTRIC_BLOCK.get());
 
             }).build());
 

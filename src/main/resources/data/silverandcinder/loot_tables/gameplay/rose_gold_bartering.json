@@ -107,6 +107,12 @@
             {
               "type": "minecraft:tag",
               "name": "silverandcinder:barter_rose_quartz",
+              "conditions": [
+                {
+                  "condition": "silverandcinder:mod_loaded",
+                  "mod": "create"
+                }
+              ],
               "expand": true,
               "weight": 20,
               "functions": [

@@ -12,7 +12,9 @@
     "PiglinAiMixin",
     "FireworkRocketEntityMixin",
     "WalkNodeEvaluatorMixin",
-    "MobAccessor"
+    "ServerGamePacketListenerImplAccessor",
+    "MobAccessor",
+    "ArmorTrimMixin"
   ],
   "injectors": {
     "defaultRequire": 1

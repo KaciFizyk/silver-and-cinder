@@ -34,6 +34,7 @@ public class SilverAndCinderJeiPlugin implements IModPlugin {
         info(registration, "silver_bell", ModBlocks.SILVER_BELL.get());
         info(registration, "silver_pressure_plate", ModBlocks.SILVER_PRESSURE_PLATE.get());
         info(registration, "explosive_barrel", ModBlocks.EXPLOSIVE_BARREL.get());
+        info(registration, "piezoelectric_block", ModBlocks.PIEZOELECTRIC_BLOCK.get());
         info(registration, "pythracite_and_steel", ModItems.PYTHRACITE_AND_STEEL.get());
         info(registration, "blazesteel_tools", ModItems.BLAZESTEEL_SWORD.get(), ModItems.BLAZESTEEL_PICKAXE.get(),
                 ModItems.BLAZESTEEL_AXE.get(), ModItems.BLAZESTEEL_SHOVEL.get(), ModItems.BLAZESTEEL_HOE.get());

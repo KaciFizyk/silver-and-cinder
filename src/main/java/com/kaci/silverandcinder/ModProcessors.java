@@ -1,11 +1,13 @@
 package com.kaci.silverandcinder;
 
+import com.kaci.silverandcinder.worldgen.processor.ExtinguishProcessor;
 import com.kaci.silverandcinder.worldgen.processor.FillIfAirProcessor;
-import com.kaci.silverandcinder.worldgen.processor.RequireCoverProcessor;
 import com.kaci.silverandcinder.worldgen.processor.BridgeFloorProcessor;
+import com.kaci.silverandcinder.worldgen.processor.HangingProcessor;
+import com.kaci.silverandcinder.worldgen.processor.PondProcessor;
 import com.kaci.silverandcinder.worldgen.processor.SupportPillarProcessor;
-import com.kaci.silverandcinder.worldgen.processor.RemoveIfExposedProcessor;
-import com.kaci.silverandcinder.worldgen.processor.BiomeBlockSwapProcessor;
+import com.kaci.silverandcinder.worldgen.processor.WoodProcessor;
+import com.kaci.silverandcinder.worldgen.processor.YardProcessor;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorType;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -19,20 +21,26 @@ public class ModProcessors {
     public static final RegistryObject<StructureProcessorType<FillIfAirProcessor>> FILL_IF_AIR =
             PROCESSORS.register("fill_if_air", () -> () -> FillIfAirProcessor.CODEC);
 
-    public static final RegistryObject<StructureProcessorType<RequireCoverProcessor>> REQUIRE_COVER =
-            PROCESSORS.register("require_cover", () -> () -> RequireCoverProcessor.CODEC);
-
     public static final RegistryObject<StructureProcessorType<BridgeFloorProcessor>> BRIDGE_FLOOR =
             PROCESSORS.register("bridge_floor", () -> () -> BridgeFloorProcessor.CODEC);
 
     public static final RegistryObject<StructureProcessorType<SupportPillarProcessor>> SUPPORT_PILLARS =
             PROCESSORS.register("support_pillars", () -> () -> SupportPillarProcessor.CODEC);
 
-    public static final RegistryObject<StructureProcessorType<RemoveIfExposedProcessor>> REMOVE_IF_EXPOSED =
-            PROCESSORS.register("remove_if_exposed", () -> () -> RemoveIfExposedProcessor.CODEC);
+    public static final RegistryObject<StructureProcessorType<WoodProcessor>> WOOD =
+            PROCESSORS.register("wood", () -> () -> WoodProcessor.CODEC);
 
-    public static final RegistryObject<StructureProcessorType<BiomeBlockSwapProcessor>> BIOME_BLOCK_SWAP =
-            PROCESSORS.register("biome_block_swap", () -> () -> BiomeBlockSwapProcessor.CODEC);
+    public static final RegistryObject<StructureProcessorType<YardProcessor>> YARD =
+            PROCESSORS.register("yard", () -> () -> YardProcessor.CODEC);
+
+    public static final RegistryObject<StructureProcessorType<PondProcessor>> POND =
+            PROCESSORS.register("pond", () -> () -> PondProcessor.CODEC);
+
+    public static final RegistryObject<StructureProcessorType<HangingProcessor>> HANGING =
+            PROCESSORS.register("hanging", () -> () -> HangingProcessor.CODEC);
+
+    public static final RegistryObject<StructureProcessorType<ExtinguishProcessor>> EXTINGUISH =
+            PROCESSORS.register("extinguish", () -> () -> ExtinguishProcessor.CODEC);
 
     public static void register(IEventBus bus) {
         PROCESSORS.register(bus);

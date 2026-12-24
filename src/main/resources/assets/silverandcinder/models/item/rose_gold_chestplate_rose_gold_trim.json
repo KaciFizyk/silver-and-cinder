@@ -2,6 +2,6 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "silverandcinder:item/rose_gold_chestplate",
-    "layer1": "minecraft:trims/items/chestplate_trim_rose_gold"
+    "layer1": "minecraft:trims/items/chestplate_trim_rose_gold_darker"
   }
 }

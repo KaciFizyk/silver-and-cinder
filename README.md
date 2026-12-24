@@ -6,7 +6,7 @@
 
 A Minecraft mod that adds new ores, alloys and gear to enhance the Minecraft world.
 
-**Latest version:** 0.4.0-beta | **Minecraft:** 1.20.1 | **Loader:** Forge 47+
+**Latest version:** 0.5.0-beta | **Minecraft:** 1.20.1 | **Loader:** Forge 47+
 
 ## Materials
 

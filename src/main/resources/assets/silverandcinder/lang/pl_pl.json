@@ -170,6 +170,7 @@
   "message.silverandcinder.explosive_barrel.charge": "Ładunek: %s / %s",
   "message.silverandcinder.explosive_barrel.full": "Beczka jest zbyt pełna (%s / %s)",
   "jei.silverandcinder.info.explosive_barrel": "Kliknij PPM beczkę wybuchową prochem (+1) lub pytracytem (+2), aby ją naładować, maksymalnie do 40. Pusta beczka wybucha z mocą 3 (TNT: 4), pełna z mocą 23. Kliknij PPM pustą ręką, aby sprawdzić ładunek; komparator też go odczyta. Zniszczona beczka zachowuje ładunek. Po zapaleniu zostaje w miejscu.",
+  "jei.silverandcinder.info.piezoelectric_block": "Gdy gracz, mob lub spadający blok wyląduje na bloku piezoelektrycznym, ten wysyła krótki impuls redstone. Siła sygnału jest równa wysokości upadku w blokach, maksymalnie 15. Miękkie lądowanie (kura, Powolne opadanie) daje tylko 1. Uruchamiają go też pociski: im szybsze, tym silniejszy sygnał. Upuszczone przedmioty go nie uruchamiają.",
   "block.silverandcinder.argentite": "Argentyt",
   "block.silverandcinder.argentite_stairs": "Schody z argentytu",
   "block.silverandcinder.argentite_slab": "Płyta z argentytu",
@@ -226,5 +227,16 @@
   "block.silverandcinder.small_nether_quartz_bud": "Mały pąk kwarcu netherowego",
   "block.silverandcinder.medium_nether_quartz_bud": "Średni pąk kwarcu netherowego",
   "block.silverandcinder.large_nether_quartz_bud": "Duży pąk kwarcu netherowego",
-  "block.silverandcinder.nether_quartz_cluster": "Skupisko kwarcu netherowego"
+  "block.silverandcinder.nether_quartz_cluster": "Skupisko kwarcu netherowego",
+  "block.silverandcinder.piezoelectric_block": "Blok piezoelektryczny",
+  "subtitles.silverandcinder.block.piezoelectric_block.activate": "Blok piezoelektryczny iskrzy",
+  "advancements.silverandcinder.silver_mine.title": "Gorączka srebra",
+  "advancements.silverandcinder.silver_mine.description": "Wejdź do opuszczonej kopalni srebra",
+  "advancements.silverandcinder.under_pressure.title": "Pod presją",
+  "advancements.silverandcinder.under_pressure.description": "Uzyskaj sygnał o sile 15, spadając na blok piezoelektryczny",
+  "filled_map.silverandcinder.silver_mine": "Mapa kopalni srebra",
+  "book.silverandcinder.foreman_log": "Dziennik sztygara",
+  "book.silverandcinder.foreman_log.1": "Dzień 41\n\nŻyła idzie głębiej, niż przysięgali mierniczy. Dziś otworzyliśmy wielką komorę. Srebro w każdej ścianie. Chłopcy śpiewali całą drogę do wyjścia.",
+  "book.silverandcinder.foreman_log.2": "Dzień 58\n\nNocą coś chodzi po dolnych chodnikach. Do srebrnych latarni się nie zbliża. Kazałem powiesić po jednej w każdej sypialni i przy wejściu.",
+  "book.silverandcinder.foreman_log.3": "Dzień 63\n\nZmarznięci przebili się od dołu. Zamykamy, co się da, resztę zostawiamy. Amulet powinien być w magazynie, jeśli nikt go nie zabrał. Kto to czyta, niech go znajdzie i ucieka."
 }

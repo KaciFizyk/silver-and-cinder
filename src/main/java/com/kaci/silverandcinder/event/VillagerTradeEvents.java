@@ -3,6 +3,8 @@ package com.kaci.silverandcinder.event;
 import com.kaci.silverandcinder.ModBlocks;
 import com.kaci.silverandcinder.ModItems;
 import com.kaci.silverandcinder.SilverAndCinder;
+import com.kaci.silverandcinder.worldgen.structure.MineMaps;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.npc.VillagerProfession;
 import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.item.ItemStack;
@@ -18,6 +20,7 @@ import java.util.List;
 @Mod.EventBusSubscriber(modid = SilverAndCinder.MODID, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class VillagerTradeEvents {
     private static final float PRICE_MULTIPLIER = 0.05f;
+    private static final float MAP_PRICE_MULTIPLIER = 0.2f;
 
     @SubscribeEvent
     public static void addTrades(VillagerTradesEvent event) {
@@ -33,6 +36,9 @@ public class VillagerTradeEvents {
         }
         if (profession == VillagerProfession.LIBRARIAN) {
             add(event, 3, sell(ModBlocks.ROSE_GOLD_LANTERN.get(), 3, 1, 12, 5));
+        }
+        if (profession == VillagerProfession.CARTOGRAPHER) {
+            add(event, 3, silverMineMap(13, 12, 10));
         }
         if (profession == VillagerProfession.FARMER) {
             add(event, 5, sell(ModItems.ROSE_GOLD_BERRIES.get(), 3, 3, 12, 30));
@@ -52,5 +58,13 @@ public class VillagerTradeEvents {
     private static VillagerTrades.ItemListing sell(ItemLike item, int emeralds, int count, int maxUses, int xp) {
         return (trader, random) -> new MerchantOffer(
                 new ItemStack(Items.EMERALD, emeralds), new ItemStack(item, count), maxUses, xp, PRICE_MULTIPLIER);
+    }
+
+    private static VillagerTrades.ItemListing silverMineMap(int emeralds, int maxUses, int xp) {
+        return (trader, random) -> {
+            ItemStack map = trader.level() instanceof ServerLevel level ? MineMaps.create(level, trader.blockPosition()) : null;
+            return map == null ? null : new MerchantOffer(new ItemStack(Items.EMERALD, emeralds),
+                    new ItemStack(Items.COMPASS), map, maxUses, xp, MAP_PRICE_MULTIPLIER);
+        };
     }
 }
